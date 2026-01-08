@@ -1,0 +1,259 @@
+/* Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #ffffff;
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1360px;
+    height: 379px;
+    gap: 32px;
+    margin: 0 auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+/* Navbar */
+
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+}
+
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+    width: 365px;
+    height: 24px;
+    font-weight: 500px;
+    font-size: 16px;
+}
+
+.btn-primary {
+    background: #4A8B6F;
+    color: white;
+    padding:12px 16px 12px 16px;
+    border-radius: 4px;
+    font-weight: 600px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+/* Hero Section */
+.hero {
+    background: url('/assets/hero-bg.png');
+    margin-top: 20px;
+    max-width: 1600px;
+    height: 674px;
+    padding: 70px 120px 134px 120px;
+}
+
+.badge {
+    background: rgba(255, 255, 255, 0.2);
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 12px;
+    border: 1px solid #ddd;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin: 20px 0;
+}
+
+.highlight {
+    color: #4CAF50;
+}
+
+.hero p {
+    max-width: 700px;
+    margin: 0 auto 30px;
+    font-size: 18px;
+    color: #ccc;
+}
+
+.hero-btns  {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.hero-btns .btn-primary1 {
+    background:fixed;
+    color: white;
+    padding: 12px 16px 12px 16px;
+    border-radius: 4px;
+    border: 1px solid white;
+}
+
+/* Problems Section */
+.problems {
+    padding: 80px 0;
+}
+
+.problems h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.sub-text {
+    color: #777;
+    margin-bottom: 50px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    padding: 30px;
+    border: 1px solid #f0f0f0;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+.card .icon-red {
+    background-color: #F95555;
+    width: 60px;
+    height: 60px;
+    margin-left: 111px;
+    margin-top: 50px;
+    border-radius: 50%;
+    align-items: center;
+}
+.card .icon-red img {
+    margin-top: 15px;
+}
+
+
+.card:hover {
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+}
+
+.icon {
+    font-size: 30px;
+    margin-bottom: 15px;
+    color: #e74c3c;
+}
+
+.card h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 14px;
+    color: #666;
+}
+
+.brain {
+    display: flex;
+}
+.brain .img1 {
+    width: 500px;
+    height: 500px;
+    border-radius: 12px;
+    margin-left: 130px;
+}
+.brain1 {
+    margin-top: 40px;
+    margin-left: 20px;
+    width: 700px;
+    height: 228px;
+    gap: 16px;
+}
+.barin1 p {
+    width: 700px;
+    height: 60px;
+}
+.right {
+    display: flex;
+    margin-top: 10px;
+}
+
+/* CTA Section */
+.cta-section {
+    padding: 80px 20px;
+}
+
+.cta-box {
+    background: #f9f9f9;
+    width: 1360px;
+    height: 384px;
+    background-color: #F7F6F2;
+    padding: 80px 40px 80px 40px;
+    border-radius: 15px;
+    text-align: center;
+    gap: 24px;
+    margin: 0 auto;
+}
+.cta-box a {
+    text-decoration: none;
+}
+
+.cta-box h2 {
+    margin-bottom: 15px;
+}
+
+.cta-box p {
+    margin-bottom: 30px;
+    color: #555;
+}
+
+.small-text {
+    font-size: 12px;
+    margin-top: 15px;
+    color: #999 !important;
+}
+
+/* Footer */
+footer {
+    background: #051622;
+    width: 1600px;
+    height: 250px;
+    color: white;
+    padding: 50px 0 20px;
+    text-align: center;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px 40px;
+}
+
+.social-links p {
+    font-size: 14px;
+    height: 54px;
+    margin-bottom: 10px;
+}
+
+.social-links a {
+    color: white;
+    margin: 0 10px;
+    font-size: 20px;
+}
+
+.copyright {
+    font-size: 12px;
+    color: #666;
+    border-top: 1px solid #1a2a35;
+    padding-top: 20px;
+}
